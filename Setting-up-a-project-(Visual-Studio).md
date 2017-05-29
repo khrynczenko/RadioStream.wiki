@@ -1,4 +1,4 @@
-# Indtroduction
+# Introduction
 This page tries to briefly introduce You how to set up a project on Windows using Visual Studio so You can work with RadioStream.  
 
 ### nana  
