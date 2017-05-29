@@ -17,8 +17,8 @@ D:/nana 1.5.0/nana/build/bin/nana_v140_Debug_x86.lib (in case of debug/x86).
 This .lib file is what You will need to link to your project. (it's for static linkage, it means that You don't need corresponding .dll)  
 
 ### BASS  
-https://www.un4seen.com/
-Bass is fairly easy to work with, it already comes with precompiled lib for choosen platfroms. Be aware these are dynamically linked, it got corresponding dll you need to include where executable is. You can find the lib and header files under bass24/c/ folder, for me it is :  
+https://www.un4seen.com/  
+BASS is fairly easy to work with, it already comes with precompiled lib for choosen platfroms. Be aware these are dynamically linked, it got corresponding dll you need to include where executable is. You can find the lib and header files under bass24/c/ folder, for me it is :  
 D:/bass24/c/bass.h  
 D:/bass24/c/bass.lib  
 DLL file rests in the root folder of bass i.e.
@@ -26,7 +26,7 @@ D:/bass24/bass.dll (there is also 64 bit version under D:\bass24/x64/bass.dll)
 ![bass dll path](https://preview.ibb.co/nnCcSa/wiki_bass_dll_path.jpg)
 ![bass lib header path](https://image.ibb.co/dKn0fv/wiki_bass_libheader_path.jpg)
 ### JSON for modern C++  
-https://nlohmann.github.io/json/  
+https://github.com/nlohmann/json  
 This is header only library, u don't need to do anything beside including header file to your project. It is stored in the src file in the repository.
 
 ## Putting it all together  
