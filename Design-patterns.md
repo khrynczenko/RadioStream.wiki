@@ -22,4 +22,4 @@ void StatesManager::switch_state(States::ID id)
 
 
 ### Observer
-There are many reads about Observer pattern (for example [here](https://www.codeproject.com/Articles/328365/Understanding-and-Implementing-Observer-Pattern)) so I will not talk much about it. Basically Observer instances are waiting for something specific to happen and when it does, they fire corresponding code.
+There are many reads about Observer pattern (for example [here](https://www.codeproject.com/Articles/328365/Understanding-and-Implementing-Observer-Pattern)) so I will not talk much about it. Basically Observer instances are waiting for something specific to happen and when it does, they fire corresponding code. In our case one observer is a StreamObserver that waits for things such as change in volume, new station event etc.
