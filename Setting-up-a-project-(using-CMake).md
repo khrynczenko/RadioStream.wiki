@@ -1,0 +1,1 @@
+The best way and probably the easiest is to build a project using CMakeLists.txt provided with the project. To see what needs to be done before executing it and building you should check the Travis CI file namely .travis.yaml. Basically its a list of commands that are executed in the shell. If you follow this list you should be able to build the project.
